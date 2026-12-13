@@ -64,3 +64,5 @@ void deleteItemByID(ListInventory &L_Inv, int id) {
         delete P;
     }
 }
+
+//bagian B lalalalaa
